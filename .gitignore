@@ -1,0 +1,27 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build / cache
+*.log
+.cache/
+coverage/
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+
+# Kimi auto-work runtime evidence (keep structured docs, ignore traces/prompts)
+Docs/Version/*/*/traces/
+Docs/Version/*/*/prompts/
+Docs/Version/*/*/fast-auto-work-artifacts/
+
+# Temporary files
+*.tmp
+*.bak
