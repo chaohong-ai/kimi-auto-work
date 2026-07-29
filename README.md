@@ -45,6 +45,18 @@ Kimi 版本的 `auto-work` 工作流模板，灵感来自 [ai-auto-work](https:/
 └── rules/              # 运行时规则
     └── shell-interactive.md
 
+Docs/                   # 工作流产物与调研文档
+├── init/
+├── Research/           # 调研报告
+└── Version/            # 各版本/需求的 feature、plan、任务与验收产物
+
+scripts/gitlab-server/  # GitLab 服务器部署脚本（内网 Ubuntu 单机）
+├── README.md
+├── preflight.sh        # 前置检查
+├── install.sh          # 安装 GitLab + UFW + 调优
+├── setup-backup.sh     # 备份策略（保留 7 天，每日 02:00）
+└── verify.sh           # 验收检查
+
 AGENTS.md               # 通用 agent 入口
 KIMI.md                 # Kimi 专属入口
 README.md               # 本文件
@@ -91,6 +103,19 @@ FAST_AUTO_WORK_COMMIT=1 bash .kimi/scripts/fast-auto-work.sh v0.0.1 demo-fix "�
 - 禁止 Kimi 直接修改 `.git/` 内任何文件。
 - 所有阶段产物落在 `Docs/Version/{version_id}/{feature_name}/`。
 - 必须通过编译/测试门禁后才能进入 AI review 或提交。
+
+## 附属工具：GitLab 服务器部署
+
+`scripts/gitlab-server/` 提供一套幂等脚本，用于在内网 Ubuntu Server（22.04 / 24.04）上部署 GitLab（Omnibus 包）：
+
+```bash
+sudo bash preflight.sh        # 1. 前置检查
+sudo bash install.sh          # 2. 安装 + 调优
+sudo bash setup-backup.sh     # 3. 备份策略
+sudo bash verify.sh           # 4. 验收
+```
+
+详见 `scripts/gitlab-server/README.md`。
 
 ## 贡献与维护
 
