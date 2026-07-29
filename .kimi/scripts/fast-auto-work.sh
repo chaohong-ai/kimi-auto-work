@@ -150,7 +150,7 @@ Kimi fast-auto-work 环境预检完成
 自动 commit: $([ "$FORCE_COMMIT" = "1" ] && echo yes || echo no)
 需求长度:   $(printf '%s' "$REQUIREMENT" | wc -c) bytes
 --------------------------------------------
-后续请由 Kimi 按 .kimi/commands/fast-auto-work.md 执行：
+后续请由 Kimi 按 /fast-auto-work 工作流（.kimi-code/skills/fast-auto-work/SKILL.md）执行：
   1. 直接实现代码（≤3 实现文件）
   2. 运行编译/测试门禁
   3. 如超出快路径范围，写入 escalation 文件并停止

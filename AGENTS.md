@@ -22,7 +22,7 @@
 - `/fast-auto-work` — 快速通道：直接开发 + 编译/测试门禁（仅小改动）
 - `/manual-work` — 人工主导：生成分类与 plan，由人工确认后执行
 
-详见 `.kimi/commands/*.md`。
+三个工作流已注册为项目级 Skill（`.kimi-code/skills/<name>/SKILL.md`），在 CLI 中直接用 `/<name>` 调用。
 
 ## 补充约定
 

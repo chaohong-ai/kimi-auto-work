@@ -1,5 +1,7 @@
 ---
+name: manual-work
 description: 人工主导的工作流：完成分类、调研、生成 feature.md 与 plan.md，由人工确认后进入开发
+whenToUse: 当用户希望人工主导需求梳理和方案确认，不自动进入编码阶段时使用
 argument-hint: <version_id> <feature_name> [需求描述]
 ---
 

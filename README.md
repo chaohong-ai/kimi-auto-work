@@ -27,13 +27,14 @@ Kimi 版本的 `auto-work` 工作流模板，灵感来自 [ai-auto-work](https:/
 └── context/
     └── project.md      # 项目概览
 
+.kimi-code/skills/   # 工作流命令（Kimi Code 原生 Skill）
+├── auto-work/SKILL.md
+├── fast-auto-work/SKILL.md
+└── manual-work/SKILL.md
+
 .kimi/                  # Kimi Code CLI 运行时层
 ├── README.md
 ├── constitution.md     # Kimi 专属代码约束
-├── commands/           # 工作流命令定义
-│   ├── auto-work.md
-│   ├── fast-auto-work.md
-│   └── manual-work.md
 ├── scripts/            # 编排脚本（环境预检/门禁）
 │   ├── auto-work.sh
 │   ├── fast-auto-work.sh
@@ -59,7 +60,7 @@ README.md               # 本文件
 bash .kimi/scripts/auto-work.sh v0.0.1 demo-feature "添加用户登录接口"
 ```
 
-然后让 Kimi 按 `.kimi/commands/auto-work.md` 继续执行各阶段。
+然后在 Kimi Code CLI 中运行 `/auto-work v0.0.1 demo-feature "添加用户登录接口"` 继续执行各阶段。
 
 ### 2. 快速小改
 
@@ -73,7 +74,7 @@ FAST_AUTO_WORK_COMMIT=1 bash .kimi/scripts/fast-auto-work.sh v0.0.1 demo-fix "�
 
 适用于需求尚不清晰、需要人工确认后再执行的场景。
 
-参考 `.kimi/commands/manual-work.md`，由 Kimi 生成分类、`feature.md` 与 `plan.md`，人工确认后再决定是否进入开发。
+在 Kimi Code CLI 中运行 `/manual-work v0.0.1 demo-feature "需求描述"`，由 Kimi 生成分类、`feature.md` 与 `plan.md`，人工确认后再决定是否进入开发。
 
 ## 三级通道
 

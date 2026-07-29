@@ -22,6 +22,9 @@ Docs/Version/*/*/traces/
 Docs/Version/*/*/prompts/
 Docs/Version/*/*/fast-auto-work-artifacts/
 
+# Kimi Code project-local settings (machine-specific)
+.kimi-code/local.toml
+
 # Temporary files
 *.tmp
 *.bak

@@ -1,5 +1,7 @@
 ---
+name: fast-auto-work
 description: 面向小改动的快速开发流程，跳过调研/方案/验收文档，只做实现 + 编译 + 相关测试
+whenToUse: 当用户要求快速完成小改动、Bug 修复或小范围扩展（通常 ≤3 个实现文件），不需要调研/方案/验收流程时使用
 argument-hint: <version_id> <feature_name> [需求描述]
 ---
 

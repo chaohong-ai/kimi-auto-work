@@ -1,5 +1,7 @@
 ---
+name: auto-work
 description: 给一个需求，AI 自动完成调研 → 方案 → 方案 Review → 开发 → 开发 Review → 验收 → 推送全流程
+whenToUse: 当用户要求全自动完成一个需求的开发交付（调研、方案、开发、验收、推送）时使用
 argument-hint: <version_id> <feature_name> [需求描述]
 ---
 

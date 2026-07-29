@@ -74,4 +74,4 @@ Scope: Kimi Code CLI / 其他在本仓库工作的 AI agent
 
 1. 宪法核心原则（本文件）及模块详细规则（`.ai/constitution/*.md`）
 2. 共享项目文档，例如 `.ai/context/project.md` 与 `Docs/Architecture/`
-3. agent 专用运行时文件，例如 `.kimi/commands/*`、`.kimi/scripts/*`
+3. agent 专用运行时文件，例如 `.kimi-code/skills/*`、`.kimi/scripts/*`

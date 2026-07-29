@@ -2,7 +2,7 @@
 # auto-work.sh
 # Kimi auto-work 工作流的外层编排助手。
 # 负责目录初始化、环境预检、需求合并、分类落盘与日志创建。
-# AI 各阶段由 .kimi/commands/auto-work.md 调用 Kimi 执行；本脚本不直接调用模型。
+# AI 各阶段由 Kimi 按 .kimi-code/skills/auto-work/SKILL.md 执行；本脚本不直接调用模型。
 
 set -euo pipefail
 
@@ -103,7 +103,7 @@ Kimi auto-work 环境预检完成
 日志:     ${LOG_FILE}
 需求长度: $(printf '%s' "$REQUIREMENT" | wc -c) bytes
 --------------------------------------------
-后续请由 Kimi 按 .kimi/commands/auto-work.md 执行各阶段：
+后续请由 Kimi 按 /auto-work 工作流（.kimi-code/skills/auto-work/SKILL.md）执行各阶段：
   1. 需求分类
   2. 技术调研（如需要）
   3. 生成 feature.md

@@ -5,7 +5,7 @@
 
 ## 1. Kimi 工作流入口
 
-Kimi 在本仓库的主要工作流由 `.kimi/commands/` 定义：
+Kimi 在本仓库的主要工作流已注册为项目级 Skill（`.kimi-code/skills/`），在 CLI 中直接用 `/<name>` 调用：
 
 | 命令 | 场景 | 产物 |
 |------|------|------|
